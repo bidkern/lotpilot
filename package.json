@@ -19,7 +19,7 @@
     "seed:admin": "tsx scripts/seed-admin.ts"
   },
   "dependencies": {
-    "@auth/prisma-adapter": "^2.11.1",
+    "@auth/prisma-adapter": "^2.11.3",
     "@aws-sdk/client-s3": "^3.930.0",
     "@prisma/adapter-pg": "^7.8.0",
     "@prisma/client": "^7.8.0",
@@ -27,7 +27,7 @@
     "cheerio": "^1.2.0",
     "lucide-react": "^0.577.0",
     "next": "^16.2.4",
-    "next-auth": "^5.0.0-beta.30",
+    "next-auth": "^5.0.0-beta.32",
     "pg": "^8.16.3",
     "pg-boss": "^11.1.1",
     "playwright": "^1.55.1",
